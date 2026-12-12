@@ -1,0 +1,14 @@
+[project]
+name = "app-combustivel"
+version = "1.0.0"
+description = "Calculadora de Combustivel"
+requires-python = ">=3.12"
+dependencies = ["flet"]
+
+[tool.flet]
+org = "com.eduag3"
+product = "Combustivel"
+
+[tool.flet.app]
+path = "src"
+module = "main"
